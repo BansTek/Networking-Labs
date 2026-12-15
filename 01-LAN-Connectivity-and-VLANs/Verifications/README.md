@@ -14,8 +14,8 @@ trunk interface.
 
 #### SW1 MAC Address Table
 
-![SW1 MAC Address Table](SW1-MAC-ADDRESS-TABLE.png)
+![SW1 MAC Address Table](SW1_MAC_ADDRESS_TABLE.png)
 
 #### SW2 MAC Address Table
 
-![SW2 MAC Address Table](SW2-MAC-ADDRESS-TABLE.png)
+![SW2 MAC Address Table](SW2_MAC_ADDRESS_TABLEE.png)
