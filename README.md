@@ -1,21 +1,60 @@
 # Networking Labs
 
-I started this repository while I was studying for the CCNA. Now that I've passed, I'm going back to the basics and rebuilding my labs one at a time.
+## Introduction
 
-One thing I want to get better at is tracing what happens to a packet along the way. When a ping fails, how do I narrow down where the problem is?
+This repository contains a collection of hands-on networking laboratories
+using Cisco Packet Tracer and GNS3. It focuses on applying networking
+concepts through network design, configuration, implementation,
+verification, and troubleshooting.
 
-## The first lab
+The laboratories cover networking fundamentals, routing and switching,
+network services, security, redundancy, and network operations through
+practical scenarios inspired by real-world business environments.
 
-[01 · LAN Connectivity and VLANs](./01-LAN-Connectivity-and-VLANs/)
+## Repository Contents
 
-I'm starting with a small company that has two offices. Sales, IT and HR each have a workstation in both offices. The two switches share one link, and each department needs to communicate across that link while staying on its own VLAN.
+Each laboratory is organized into its own directory and may include
+the following:
 
-Once all three departments can reach their counterparts, I'll simulate a problem that affects only IT. I'll use the working Sales and HR connections to help narrow down the cause.
+- **README.md** – Laboratory overview, objectives, requirements, and implementation details.
+- **Network Topology** – Logical network diagrams and device connections.
+- **IP Addressing Plan** – IP address allocation, subnetting, and VLAN assignments.
+- **Configurations** – Router, switch, and other network device configurations.
+- **Verifications** – Connectivity tests, command outputs, and screenshots.
+- **Troubleshooting** – Network issues encountered, root causes, and solutions.
+- **Project Files** – Cisco Packet Tracer and GNS3 project files.
 
-## What's in each lab
+## Tools and Technologies
 
-I'll use Cisco Packet Tracer and GNS3 Desktop, depending on what I need to test. As I finish each lab, I'll add the topology, device configurations and test results. When I run into an issue, I'll document what I noticed, what I checked and how I verified the fix.
+- Cisco Packet Tracer
+- GNS3
+- Cisco IOS
+- Wireshark
+- IPv4 and IPv6
+- Routing and Switching
+- Network Services and Security
 
-The folders are set up for the rebuild. I'll update this page as I complete each lab.
+## Networking Lab Projects
 
-[Vans Gonzales](https://github.com/BansTek) · CCNA · University of Cebu – Main Campus
+| No. | Laboratory |
+|-----|------------|
+| 01 | [LAN Connectivity and VLANs](./01-LAN-Connectivity-and-VLANs/) |
+| 02 | [Switching Redundancy and EtherChannel](./02-Switching-Redundancy-and-EtherChannel/) |
+| 03 | [Inter-VLAN Routing](./03-Inter-VLAN-Routing/) |
+| 04 | [Static and Dynamic Routing](./04-Static-and-Dynamic-Routing/) |
+| 05 | [Network Services](./05-Network-Services/) |
+| 06 | [Internet Connectivity and NAT](./06-Internet-Connectivity-and-NAT/) |
+| 07 | [Network Security and ACLs](./07-Network-Security-and-ACLs/) |
+| 08 | [Gateway Redundancy and HSRP](./08-Gateway-Redundancy-and-HSRP/) |
+| 09 | [Wireless Networking](./09-Wireless-Networking/) |
+| 10 | [Network Monitoring and Troubleshooting](./10-Network-Monitoring-and-Troubleshooting/) |
+| 11 | [IPv6 and Dual Stack](./11-IPv6-and-Dual-Stack/) |
+| 12 | [WAN and Branch Connectivity](./12-WAN-and-Branch-Connectivity/) |
+
+## Author
+
+**Vans Mcklyed S. Gonzales**  
+Cisco Certified Network Associate (CCNA)  
+BS Information Technology – University of Cebu – Main Campus
+
+[GitHub](https://github.com/BansTek) | [LinkedIn](https://www.linkedin.com/in/vans-mcklyed-gonzales-04ba71451/)
