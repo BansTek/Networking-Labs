@@ -18,7 +18,7 @@ trunk interface.
 
 #### SW2 MAC Address Table
 
-![SW2 MAC Address Table](SW2_MAC_ADDRESS_TABLEE.png)
+![SW2 MAC Address Table](SW2_MAC_ADDRESS_TABLE.png)
 
 ### VLAN Isolation Testing
 
