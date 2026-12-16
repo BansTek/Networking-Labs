@@ -1,0 +1,50 @@
+enable
+configure terminal
+
+hostname SW2
+no ip domain-lookup
+
+spanning-tree mode pvst
+
+vlan 10
+ name SALES
+exit
+
+vlan 20
+ name IT
+exit
+
+vlan 30
+ name HR
+exit
+
+interface FastEthernet0/1
+ description SALES - B
+ switchport mode access
+ switchport access vlan 10
+ no shutdown
+exit
+
+interface FastEthernet0/2
+ description IT - B
+ switchport mode access
+ switchport access vlan 20
+ no shutdown
+exit
+
+interface FastEthernet0/3
+ description HR - B
+ switchport mode access
+ switchport access vlan 30
+ no shutdown
+exit
+
+interface GigabitEthernet0/1
+ description TRUNK_TO_SW1
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30
+ no shutdown
+exit
+
+end
+copy running-config startup-config

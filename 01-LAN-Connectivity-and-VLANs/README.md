@@ -149,6 +149,7 @@ of employees.
 
 - [Network Topology](./LAB01_TOPOLOGY.png)
 - [Cisco Packet Tracer Project](./Packet-Tracer/LAB01_LAN_Connectivity_and_VLANs.pkt)
+- [Switch Configurations](./Configurations/)
 - [Network Verification](./Verifications/)
 
 ---
