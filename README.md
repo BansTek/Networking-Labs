@@ -2,54 +2,33 @@
 
 ## Introduction
 
-This repository contains a collection of hands-on networking laboratories
-using Cisco Packet Tracer and GNS3. It focuses on applying networking
-concepts through network design, configuration, implementation,
-verification, and troubleshooting.
-
-The laboratories cover networking fundamentals, routing and switching,
-network services, security, redundancy, and network operations through
-practical scenarios inspired by real-world business environments.
-
-## Repository Contents
-
-Each laboratory is organized into its own directory and may include
-the following:
-
-- **README.md** – Laboratory overview, objectives, requirements, and implementation details.
-- **Network Topology** – Logical network diagrams and device connections.
-- **IP Addressing Plan** – IP address allocation, subnetting, and VLAN assignments.
-- **Configurations** – Router, switch, and other network device configurations.
-- **Verifications** – Connectivity tests, command outputs, and screenshots.
-- **Troubleshooting** – Network issues encountered, root causes, and solutions.
-- **Project Files** – Cisco Packet Tracer and GNS3 project files.
-
-## Tools and Technologies
-
-- Cisco Packet Tracer
-- GNS3
-- Cisco IOS
-- Wireshark
-- IPv4 and IPv6
-- Routing and Switching
-- Network Services and Security
+This portfolio documents the networks I build and test in Cisco Packet Tracer. Each lab starts with a business requirement and includes the network design, addressing plan, project file and test results.
 
 ## Networking Lab Projects
 
-| No. | Laboratory |
-|-----|------------|
-| 01 | [LAN Connectivity and VLANs](./01-LAN-Connectivity-and-VLANs/) |
-| 02 | [Switching Redundancy and EtherChannel](./02-Switching-Redundancy-and-EtherChannel/) |
-| 03 | [Inter-VLAN Routing](./03-Inter-VLAN-Routing/) |
-| 04 | [Static and Dynamic Routing](./04-Static-and-Dynamic-Routing/) |
-| 05 | [Network Services](./05-Network-Services/) |
-| 06 | [Internet Connectivity and NAT](./06-Internet-Connectivity-and-NAT/) |
-| 07 | [Network Security and ACLs](./07-Network-Security-and-ACLs/) |
-| 08 | [Gateway Redundancy and HSRP](./08-Gateway-Redundancy-and-HSRP/) |
-| 09 | [Wireless Networking](./09-Wireless-Networking/) |
-| 10 | [Network Monitoring and Troubleshooting](./10-Network-Monitoring-and-Troubleshooting/) |
-| 11 | [IPv6 and Dual Stack](./11-IPv6-and-Dual-Stack/) |
-| 12 | [WAN and Branch Connectivity](./12-WAN-and-Branch-Connectivity/) |
+| No. | Laboratory | What I tested |
+| --- | --- | --- |
+| 01 | [LAN Connectivity and VLANs](./01-LAN-Connectivity-and-VLANs/) | Can Sales, IT and HR each communicate across two offices while sharing a single trunk? |
+
+## Lab 01 at a glance
+
+I connected two Cisco Catalyst 2960 switches over one 802.1Q trunk. Each department has its own VLAN and IPv4 subnet. For each department, I verified that the PCs in Office A and Office B could ping each other.
+
+To test VLAN isolation, I moved the SALES-B switch port from VLAN 10 to VLAN 20 without changing either PC’s IP address or subnet mask. Packet loss went from 0% to 100% and returned to 0% when I restored the port to VLAN 10.
+
+| Resource | Contents |
+| --- | --- |
+| [Network topology](./01-LAN-Connectivity-and-VLANs/LAB01_TOPOLOGY.png) | Office layout, port assignments and VLANs |
+| [Addressing plan](./01-LAN-Connectivity-and-VLANs/README.md#network-design) | VLSM subnet allocation, workstation addresses and reserved gateways |
+| [Packet Tracer project](./01-LAN-Connectivity-and-VLANs/Packet-Tracer/LAB01_LAN_Connectivity_and_VLANs.pkt) | The two-switch network with six workstations |
+| [Verification results](./01-LAN-Connectivity-and-VLANs/Verifications/) | Switch output, connectivity tests and the VLAN isolation experiment |
+
+## Tools and Technologies
+
+- Cisco Packet Tracer and Cisco IOS CLI
+- IPv4 subnetting and VLSM
+- VLANs, access ports and 802.1Q trunking
+- MAC address learning, ARP and ICMP
 
 ## Author
 
