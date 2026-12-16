@@ -145,6 +145,29 @@ Each workstation represents a department within its respective
 office. The addressing plan accommodates the projected number
 of employees.
 
+## Outcomes and Lessons Learned
+
+All three departments successfully communicated with their
+corresponding workstations across both offices through a single
+trunk connection.
+
+Using VLSM allowed me to allocate IPv4 addresses according to
+the requirements of each department while preserving address
+space for future expansion.
+
+One of the tests I performed was temporarily assigning a Sales
+workstation to a different VLAN without changing its IP address
+or subnet mask. Communication between the two Sales workstations
+failed and was restored after correcting the VLAN assignment.
+
+Through this activity, I learned how to verify VLAN membership,
+trunk connectivity, and MAC address learning when troubleshooting
+Layer 2 connectivity issues.
+
+I also observed how switches learn multiple remote MAC addresses
+through a single trunk interface and how VLAN assignments affect
+communication between workstations.
+
 ## Project Files
 
 - [Network Topology](./LAB01_TOPOLOGY.png)
