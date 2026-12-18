@@ -10,6 +10,7 @@ This portfolio documents the networks I build and test in Cisco Packet Tracer. E
 | --- | --- | --- |
 | 01 | [LAN Connectivity and VLANs](./01-LAN-Connectivity-and-VLANs/) | Can Sales, IT and HR each communicate across two offices while sharing a single trunk? |
 | 02 | [Switching Redundancy and EtherChannel](./02-Switching-Redundancy-and-EtherChannel/) | What happens to a Sales ping when one of two links between offices fails? |
+| 03 | [Inter-VLAN Routing](./03-Inter-VLAN-Routing/) | How does a packet get from Sales to IT when both VLANs share one router interface? |
 
 ## Lab 01 at a glance
 
@@ -32,6 +33,14 @@ The first capture shows five timeouts while SW2 changed root ports. In the secon
 
 [Network topology](./02-Switching-Redundancy-and-EtherChannel/README.md#network-topology) · [Switch configuration](./02-Switching-Redundancy-and-EtherChannel/Configurations/) · [Failover tests and screenshots](./02-Switching-Redundancy-and-EtherChannel/Verifications/) · [Packet Tracer project](./02-Switching-Redundancy-and-EtherChannel/Packet-Tracer/LAB02_Switching_Redundancy_and_EtherChannel.pkt)
 
+## Lab 03 at a glance
+
+I added a Cisco 2911 router to the two-office network. Before routing, SALES-A received no replies from IT-B in four attempts. After I configured the gateways, all four replies came back.
+
+I followed one request through R1 in Packet Tracer. It entered on VLAN 10 and left on VLAN 20. Both IP addresses stayed the same, the Ethernet addresses changed and the TTL dropped from 128 to 127.
+
+[Network topology](./03-Inter-VLAN-Routing/README.md#network-topology) · [Device configurations](./03-Inter-VLAN-Routing/Configurations/) · [Packet analysis](./03-Inter-VLAN-Routing/Verifications/README.md#one-packet-through-r1) · [Packet Tracer project](./03-Inter-VLAN-Routing/Packet-Tracer/LAB03_Inter_VLAN_Routing.pkt)
+
 ## Tools and Technologies
 
 - Cisco Packet Tracer and Cisco IOS CLI
@@ -39,6 +48,7 @@ The first capture shows five timeouts while SW2 changed root ports. In the secon
 - VLANs, access ports and 802.1Q trunking
 - Per-VLAN Spanning Tree (PVST), root bridge selection and LACP EtherChannel
 - MAC address learning, ARP and ICMP
+- Inter-VLAN routing, router subinterfaces and packet analysis in Simulation Mode
 
 ## Author
 
