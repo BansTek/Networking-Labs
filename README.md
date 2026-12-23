@@ -11,6 +11,7 @@ This portfolio documents the networks I build and test in Cisco Packet Tracer. E
 | 01 | [LAN Connectivity and VLANs](./01-LAN-Connectivity-and-VLANs/) | Can Sales, IT and HR each communicate across two offices while sharing a single trunk? |
 | 02 | [Switching Redundancy and EtherChannel](./02-Switching-Redundancy-and-EtherChannel/) | What happens to a Sales ping when one of two links between offices fails? |
 | 03 | [Inter-VLAN Routing](./03-Inter-VLAN-Routing/) | How does a packet get from Sales to IT when both VLANs share one router interface? |
+| 04 | [Network Access Control and ACLs](./04-Network-Access-Control-and-ACLs/) | Can Sales use the HR web portal while only one HR workstation can ping Sales? |
 
 ## Lab 01 at a glance
 
@@ -41,6 +42,14 @@ I followed one request through R1 in Packet Tracer. It entered on VLAN 10 and le
 
 [Network topology](./03-Inter-VLAN-Routing/README.md#network-topology) · [Device configurations](./03-Inter-VLAN-Routing/Configurations/) · [Packet analysis](./03-Inter-VLAN-Routing/Verifications/README.md#one-packet-through-r1) · [Packet Tracer project](./03-Inter-VLAN-Routing/Packet-Tracer/LAB03_Inter_VLAN_Routing.pkt)
 
+## Lab 04 at a glance
+
+I applied an extended IPv4 access list to the Sales gateway. SALES-A could open the HR portal over HTTP and HTTPS, but its pings to the same server failed.
+
+The first policy also blocked replies to pings that HR initiated. I added an exception for Echo Replies to HR-A. Across both Sales PCs, HR-A received 8 of 8 replies and HR-B received 0 of 8. I compared the two decisions at R1 in Packet Tracer.
+
+[Network topology](./04-Network-Access-Control-and-ACLs/README.md#network-topology) · [Configuration guide](./04-Network-Access-Control-and-ACLs/Configurations/) · [Packet comparison](./04-Network-Access-Control-and-ACLs/Verifications/README.md#two-replies-at-r1) · [Packet Tracer project](./04-Network-Access-Control-and-ACLs/Packet-Tracer/LAB04_Network_Access_Control_and_ACLs.pkt)
+
 ## Tools and Technologies
 
 - Cisco Packet Tracer and Cisco IOS CLI
@@ -49,6 +58,7 @@ I followed one request through R1 in Packet Tracer. It entered on VLAN 10 and le
 - Per-VLAN Spanning Tree (PVST), root bridge selection and LACP EtherChannel
 - MAC address learning, ARP and ICMP
 - Inter-VLAN routing, router subinterfaces and packet analysis in Simulation Mode
+- Extended IPv4 ACLs, wildcard masks, rule ordering and TCP port filtering
 
 ## Author
 
